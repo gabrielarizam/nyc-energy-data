@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# MacOS
+.DS_Store
+
+# Data
+data/*.xlsx
+
+# Logs
+server.log
+
+# Backups and Zips
+*.zip
+BuildingDiscovery*/
